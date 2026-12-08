@@ -1,0 +1,1 @@
+"""Pair-scoped IAT retrieval."""

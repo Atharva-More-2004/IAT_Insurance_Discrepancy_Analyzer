@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Policy Lens · Document workspace</title><link rel="stylesheet" href="styles.css?v=20261207-tables-2"><script src="app.js?v=20261207-tables-2" defer></script></head>
+<body>
+<header><a class="brand" href="./"><span class="brandmark">◈</span> policy<span>lens</span></a><div class="header-note"><span class="dot"></span> Insurance document workspace</div></header>
+<main>
+<nav aria-label="Progress"><span id="step-upload" class="current">01 <b>Your documents</b></span><i></i><span id="step-result">02 <b>Ready to analyse</b></span></nav>
+<section id="upload-view">
+<div class="hero"><div class="eyebrow">A CLEARER VIEW OF YOUR POLICY</div><h1>Two documents.<br><em>A clearer starting point.</em></h1><p>Bring your policy documents together.<br>Upload a pair to extract and explore what’s inside.</p></div>
+<form id="upload-form">
+<div class="upload-grid">
+<div class="upload-card" data-slot="0"><div class="card-top"><span>PREVIOUS POLICY</span><span class="file-kind">PDF</span></div><label class="dropzone" for="document-1"><span class="doc-icon">↥</span><strong>Drop your previous policy</strong><span>or <u>browse files</u> to choose a PDF</span><small>PDF · Up to 20 MB</small></label><input id="document-1" type="file" accept=".pdf,application/pdf" aria-label="Previous policy PDF"><div class="selected" hidden><span class="selected-name"></span><button type="button" class="remove" aria-label="Remove first document">×</button></div><p class="slot-error" role="alert"></p></div>
+<div class="upload-card" data-slot="1"><div class="card-top"><span>CURRENT POLICY</span><span class="file-kind">PDF</span></div><label class="dropzone" for="document-2"><span class="doc-icon">↥</span><strong>Drop your current policy</strong><span>or <u>browse files</u> to choose a PDF</span><small>PDF · Up to 20 MB</small></label><input id="document-2" type="file" accept=".pdf,application/pdf" aria-label="Current policy PDF"><div class="selected" hidden><span class="selected-name"></span><button type="button" class="remove" aria-label="Remove second document">×</button></div><p class="slot-error" role="alert"></p></div>
+</div>
+<div class="submit-row"><p><span>◇</span> Text-based PDFs work best.<br><small>Scanned documents need OCR, which isn’t available yet.</small></p><button id="submit" class="primary" disabled>Ingest documents <span>↗</span></button></div>
+</form><p id="ingestion-status" class="ingestion-status" role="status" aria-live="polite">Choose both PDFs. Preparation starts automatically.</p><button id="retry" type="button" class="secondary" hidden>Retry document preparation</button><p id="analysis-note" class="analysis-note" role="status" hidden></p>
+<div id="progress" class="progress-panel" hidden role="status"><span class="spinner"></span><div><strong>Preparing your documents</strong><p>Extracting sections and tables, generating embeddings, and storing both documents in Oracle. This may take a few minutes.</p></div></div>
+<p id="error" class="error" role="alert" hidden></p>
+<div class="scope"><span class="scope-icon">⌁</span><div><strong>Understand what changed, and why.</strong><p>Prepare both policies to investigate changes in coverage, claims, discounts and premium rules. Get a source-backed explanation of premium changes, with Python-verified calculations.</p></div><span class="stage">INGESTION STAGE</span></div>
+</section>
+<section id="result-view" hidden><div class="result-heading"><div><div class="eyebrow">DOCUMENTS INGESTED</div><h1>Your policies are ready.</h1><p>Both policies have been saved successfully. Review the original-page evidence below.</p></div><button id="start-over" class="secondary">Upload another pair ↗</button></div><div class="result-grid" id="results"></div><p class="result-note">Your uploaded pair stays fixed throughout analysis and follow-up discussion.</p></section>
+</main><footer><span>policy lens / a little more clarity</span><span>Extracted text and vectors are saved in Oracle. Original PDFs are not retained by this app.</span></footer>
+</body></html>
